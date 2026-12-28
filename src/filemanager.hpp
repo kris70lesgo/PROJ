@@ -75,12 +75,12 @@ class FileManager {
 
 // ---------------------------------------------------------------------------
 
-class File {
+class PROJ_GCC_DLL File {
   protected:
     std::string name_;
     std::string readLineBuffer_{};
     bool eofReadLine_ = false;
-    explicit File(const std::string &filename);
+    PROJ_INTERNAL explicit File(const std::string &filename);
 
   public:
     virtual PROJ_DLL ~File();
@@ -93,7 +93,7 @@ class File {
     std::string PROJ_DLL read_line(size_t maxLen, bool &maxLenReached,
                                    bool &eofReached);
 
-    const std::string &name() const { return name_; }
+    PROJ_INTERNAL const std::string &name() const { return name_; }
 };
 
 // ---------------------------------------------------------------------------

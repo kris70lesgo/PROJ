@@ -146,7 +146,7 @@ class PROJ_GCC_DLL UnitOfMeasure : public util::BaseObject {
 // ---------------------------------------------------------------------------
 
 /** \brief Numeric value associated with a UnitOfMeasure. */
-class Measure : public util::BaseObject {
+class PROJ_GCC_DLL Measure : public util::BaseObject {
   public:
     // cppcheck-suppress noExplicitConstructor
     PROJ_DLL Measure(double valueIn = 0.0,
@@ -183,7 +183,7 @@ class Measure : public util::BaseObject {
 // ---------------------------------------------------------------------------
 
 /** \brief Numeric value, without a physical unit of measure. */
-class Scale : public Measure {
+class PROJ_GCC_DLL Scale : public Measure {
   public:
     PROJ_DLL explicit Scale(double valueIn = 0.0);
     PROJ_DLL explicit Scale(double valueIn, const UnitOfMeasure &unitIn);
@@ -202,7 +202,7 @@ class Scale : public Measure {
 // ---------------------------------------------------------------------------
 
 /** \brief Numeric value, with a angular unit of measure. */
-class Angle : public Measure {
+class PROJ_GCC_DLL Angle : public Measure {
   public:
     PROJ_DLL explicit Angle(double valueIn = 0.0);
     PROJ_DLL Angle(double valueIn, const UnitOfMeasure &unitIn);
@@ -221,7 +221,7 @@ class Angle : public Measure {
 // ---------------------------------------------------------------------------
 
 /** \brief Numeric value, with a linear unit of measure. */
-class Length : public Measure {
+class PROJ_GCC_DLL Length : public Measure {
   public:
     PROJ_DLL explicit Length(double valueIn = 0.0);
     PROJ_DLL Length(double valueIn, const UnitOfMeasure &unitIn);

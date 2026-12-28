@@ -462,7 +462,7 @@ using ArrayOfBaseObjectNNPtr = util::nn<ArrayOfBaseObjectPtr>;
 
 /** \brief Array of BaseObject.
  */
-class ArrayOfBaseObject final : public BaseObject {
+class PROJ_GCC_DLL ArrayOfBaseObject final : public BaseObject {
   public:
     //! @cond Doxygen_Suppress
     PROJ_DLL ~ArrayOfBaseObject() override;
@@ -474,14 +474,14 @@ class ArrayOfBaseObject final : public BaseObject {
 
     PROJ_PRIVATE :
         //! @cond Doxygen_Suppress
-        std::vector<BaseObjectNNPtr>::const_iterator
+        PROJ_INTERNAL std::vector<BaseObjectNNPtr>::const_iterator
         begin() const;
-    std::vector<BaseObjectNNPtr>::const_iterator end() const;
-    bool empty() const;
+    PROJ_INTERNAL std::vector<BaseObjectNNPtr>::const_iterator end() const;
+    PROJ_INTERNAL bool empty() const;
     //! @endcond
 
   protected:
-    ArrayOfBaseObject();
+    PROJ_INTERNAL ArrayOfBaseObject();
     INLINED_MAKE_SHARED
 
   private:
